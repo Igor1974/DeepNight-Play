@@ -5,7 +5,8 @@
 <h1 align="center">DeepNight Play</h1>
 
 <p align="center">
-  Бесплатный, лёгкий и быстрый YouTube-клиент для <b>Android TV</b> и <b>смартфонов</b> в едином стиле экосистемы <b>DeepNight</b>.
+  Бесплатный, лёгкий и быстрый YouTube-клиент для <b>Android TV</b> и <b>смартфонов</b> в едином стиле экосистемы <b>DeepNight</b>.<br/>
+  <b>Почувствуй разницу в качестве звука и видео.</b>
 </p>
 
 <p align="center">
