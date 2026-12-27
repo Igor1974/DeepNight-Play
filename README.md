@@ -113,6 +113,7 @@
 ## Экосистема DeepNight
 
 **DeepNight Play** - часть независимой экосистемы минималистичных и лёгких приложений **DeepNight** (включая [DeepNight Cinema](https://github.com/Igor1974/DeepNight-Cinema), [DeepNight DSP](https://github.com/Igor1974/DeepNight-DSP), [DeepNight Ambient](https://github.com/Igor1974/DeepNight-Ambient) и [DeepNight Launcher](https://github.com/Igor1974/Custom-Launcher-ROOT-)).
+- [DeepNight ADB Control](https://github.com/Igor1974/DeepNight-ADB-Control) - центр управления, очистки и ускорения Android TV и смартфонов (Android 8-17)
 
 - **Автор:** ~ИГОРЬ~ (Igor1974 • 4PDA)
 - **Распространение:** полностью бесплатное приложение
